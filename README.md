@@ -2,7 +2,7 @@
 
 🔹 GIS | AutoCAD | Python | SQL  
 🔹 Microsoft Azure AI-900 Certified  
-🔹 Entry-level GIS / CAD / Database Developer  
+🔹 Entry-level GIS / CAD / Python Developer  
 
 ### Projects
 - 🌍 Earthquake Analysis using QGIS
